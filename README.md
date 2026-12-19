@@ -1,1 +1,1 @@
-# nopd
+This repository contains the official implementation of our ICLR 2027 paper, **Self-Boosting Vision-Language Models with Noisy Student On-Policy Self-Distillation** ([OpenReview](https://openreview.net/forum?id=6N8dYXmsNk), [arXiv](https://arxiv.org/abs/2607.23125)).
