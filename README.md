@@ -50,7 +50,7 @@ bash run_nopd.sh
 
 We use the following evaluation frameworks to obtain the results reported in our paper:
 
-- **Table 1:** Our internal evaluation code.
+- **Table 1:** Our internal evaluation code, see `eval/`.
 - **Table 4:** [lmms-eval](https://github.com/evolvinglmms-lab/lmms-eval).
 
 ## Acknowledgements
